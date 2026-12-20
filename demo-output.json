@@ -1,0 +1,64 @@
+{
+  "project": "OrbitPay Agent",
+  "network": "stellar-testnet",
+  "horizon": "https://horizon-testnet.stellar.org",
+  "ranAt": "2026-12-20T08:42:31.347Z",
+  "invoice": {
+    "id": "INV-ORBIT-001",
+    "totalXlm": "110",
+    "milestones": [
+      {
+        "name": "Milestone 1 — prototype delivered",
+        "amountXlm": "60",
+        "proofHash": "d222567d8d2a720537fd1196681d1918c4daf54dfc377b2f6b7cdc01afed7dac"
+      },
+      {
+        "name": "Milestone 2 — final delivery",
+        "amountXlm": "40",
+        "proofHash": "688390eebd2cfd9957153f243a58e33be91dd59fdc92b3db88518214eb1b32d8"
+      }
+    ]
+  },
+  "accounts": {
+    "payer": "GBGKL5FB43DTP65XRM6J2LEA5U7XDKJLVJUAQX7CV6CXPCSZ2EF7YB35",
+    "agent": "GCWA4DUCHPN7BHVGMLJ27ZKCJSRZGLUMJF7S6JJSSBJHEJSYHSE7AUDD",
+    "worker": "GCCT6VPPWFOWD23PFUWKEAOIZ6D26STTFJJUE7NHSFGVQ4MR4AZPKABA",
+    "escrow": "GBEBSJ5JLQHBZ5T22KAVAKHX4VEXX7BB62V6C3JBEOPXMBEP26T4ZYEM"
+  },
+  "transactions": [
+    {
+      "label": "deposit",
+      "hash": "1435e71ad301e1e8f0c4faa8d762610fef3ee2ac5e1d10942f0c832441ee75da",
+      "ledger": 6346496,
+      "successful": true,
+      "explorer": "https://stellar.expert/explorer/testnet/tx/1435e71ad301e1e8f0c4faa8d762610fef3ee2ac5e1d10942f0c832441ee75da"
+    },
+    {
+      "label": "escrow-lock",
+      "hash": "639f2c174735e870da1161e2686a1a5611d499f9fc5703b09c2020ed4f5e9459",
+      "ledger": 6346497,
+      "successful": true,
+      "explorer": "https://stellar.expert/explorer/testnet/tx/639f2c174735e870da1161e2686a1a5611d499f9fc5703b09c2020ed4f5e9459"
+    },
+    {
+      "label": "release-1",
+      "hash": "69806dc866203f5bb07ee8b6c942a532d24348db1d1ac28c9d8e7e2e3d165feb",
+      "ledger": 6346498,
+      "successful": true,
+      "explorer": "https://stellar.expert/explorer/testnet/tx/69806dc866203f5bb07ee8b6c942a532d24348db1d1ac28c9d8e7e2e3d165feb"
+    },
+    {
+      "label": "release-2",
+      "hash": "6f67be9c0e24bc638302514ce3a3833c95af62465b363d2cf061365438d759a2",
+      "ledger": 6346499,
+      "successful": true,
+      "explorer": "https://stellar.expert/explorer/testnet/tx/6f67be9c0e24bc638302514ce3a3833c95af62465b363d2cf061365438d759a2"
+    }
+  ],
+  "finalBalancesXlm": {
+    "payer": "9889.9999900",
+    "escrow": "9.9999600",
+    "worker": "10100.0000000"
+  },
+  "note": "Testnet only — free faucet XLM, no real funds. Secret keys are NOT stored in this file."
+}

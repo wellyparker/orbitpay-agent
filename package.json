@@ -1,0 +1,16 @@
+{
+  "name": "orbitpay-agent",
+  "version": "0.1.0",
+  "description": "OrbitPay Agent — milestone escrow payments for AI agents on Stellar testnet (multisig escrow, proof-hash gated release)",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "demo": "node src/orbitpay.mjs demo",
+    "verify": "node src/orbitpay.mjs verify",
+    "dashboard": "node src/orbitpay.mjs dashboard"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.5.0"
+  },
+  "engines": { "node": ">=18" }
+}
