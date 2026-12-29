@@ -2,7 +2,7 @@
 
 > STATUS: BELUM SUBMIT. Jangan submit sebelum form DoraHacks terbukti fee 0
 > (butuh login tomi) dan repo publik GitHub wellyparker sudah ter-push.
-> Ganti `<REPO_URL>` setelah repo publik ada.
+> Ganti `https://github.com/wellyparker/orbitpay-agent` setelah repo publik ada.
 
 ---
 
@@ -79,7 +79,7 @@ escrow; see description for why.
 
 ## Repository
 
-<REPO_URL>
+https://github.com/wellyparker/orbitpay-agent
 
 ## Built with
 
